@@ -1,21 +1,40 @@
-# 👋 Hi, I'm Seema
+# AI Evaluation Framework for LLM-Based Products
 
-AI Product Owner with 15+ years in QA, Agile, and Enterprise Delivery.
+## Why AI Needs a Different Testing Strategy
 
-Currently transitioning into AI Product Management with focus on:
+Traditional QA focuses on deterministic systems.
+LLMs are probabilistic and require evaluation-driven validation.
 
-- LLM Evaluation Frameworks
-- Responsible AI Governance
-- AI Product Strategy
-- Quality-first AI Systems
+---
 
-## 🚀 What I'm Building
+## Core Evaluation Areas
 
-- AI Evaluation Framework for LLM Products
-- AI Chatbot Quality Optimization Case Study
-- Responsible AI Enterprise Checklist
-- AI Product Roadmap with Quality Gates
+1. Hallucination Detection
+2. Prompt Robustness Testing
+3. Bias & Fairness Validation
+4. Response Consistency
+5. Latency & Performance Monitoring
+6. Token Cost Optimization
+7. Drift Detection
 
-## 🎯 Career Focus
+---
 
-Building enterprise-grade, reliable, and scalable AI products.
+## QA to AI Mapping
+
+| Traditional QA | AI Equivalent |
+|---------------|--------------|
+| Regression Testing | Prompt Regression |
+| Load Testing | API Throughput Testing |
+| Defect Leakage | Hallucination Rate |
+| Root Cause Analysis | Model Behavior Analysis |
+
+---
+
+## Sample AI Release Checklist
+
+- Evaluation dataset defined
+- Hallucination rate < threshold
+- Cost per query validated
+- Latency within SLA
+- Risk scoring completed
+- Monitoring dashboards configured
